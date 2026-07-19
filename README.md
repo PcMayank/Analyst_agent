@@ -2,8 +2,8 @@
 
 An LLM-powered agent that takes a raw, messy CSV and autonomously performs end-to-end data analysis — profiling, cleaning, model training, explanation, and self-critique — with zero manual coding required from the user.
 
-**Live Demo:** [link here after deployment]
-**GitHub:** [link here after push]
+**Live Demo:** (https://pcmayank-analyst-agent-app-l9w2bt.streamlit.app/)
+**GitHub:** (https://github.com/PcMayank/Analyst_agent)
 
 ## Problem
 
